@@ -1,3 +1,1 @@
-- Automatyczne aktualizacje panelu ALTERmcp
-- Podgląd klatki dla Claude'a, przejścia, lista szablonów MOGRT
-- Poprawione ripple delete, przycinanie i przesuwanie razem z dźwiękiem
+- Numer wersji widoczny w nagłówku panelu
