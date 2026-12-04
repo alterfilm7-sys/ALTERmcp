@@ -1,1 +1,1 @@
-- Numer wersji widoczny w nagłówku panelu
+- Przesuwanie i ripple delete zawsze o pełne klatki
