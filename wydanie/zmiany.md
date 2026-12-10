@@ -1,1 +1,8 @@
-- Przesuwanie i ripple delete zawsze o pełne klatki
+- Panel startuje sam razem z Premiere (ukryty most w tle)
+- Kopiowanie i wklejanie klipów z zachowaniem multicamu, efektów i klatek kluczowych
+- Polecenia z menu Premiere w tle, cofnij/ponów, punkty przywracania
+- Napisy: odczyt, tworzenie, zamiana na grafiki; plansze kolorowe i warstwy dopasowania
+- Klatki kluczowe z łagodzeniem, parametry efektów, usuwanie efektów, głośność i wyciszanie
+- Transkrypcja z czasami słów i analiza głośności jako zadania w tle
+- Ścieżki: dodawanie, nazwy, celowanie; filtry dla osi czasu, znaczników i zaznaczania
+- Eksport wielu klatek, pętle, podmiana źródła klipu, mapowanie czasu, lista czcionek, After Effects
